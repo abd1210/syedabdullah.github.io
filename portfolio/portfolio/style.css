@@ -1,0 +1,340 @@
+/* Project List Headlines */
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 24px;
+}
+.project-headline {
+    background: #fff;
+    border-radius: 7px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 22px 28px;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+.project-headline:hover {
+    box-shadow: 0 6px 18px rgba(0,120,255,0.13);
+    transform: translateY(-2px) scale(1.02);
+}
+.project-link {
+    font-size: 1.18rem;
+    font-weight: 600;
+    color: #0078ff;
+    text-decoration: none;
+    letter-spacing: 0.01em;
+}
+.project-link:hover {
+    text-decoration: underline;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navbar */
+header {
+    background: #7c4646;
+    padding: 15px 40px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.profile-img {
+    width: 210px;
+    height: 250px;
+    border-radius: 100%;
+    margin-bottom: 20px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.22), 0 2px 8px rgba(0,120,255,0.10);
+    transition: transform 0.35s cubic-bezier(.25,.8,.25,1), box-shadow 0.35s;
+    perspective: 800px;
+    will-change: transform, box-shadow;
+    background: linear-gradient(120deg, #e3f0ff 60%, #f5faff 100%);
+    border: 3px solid #fff;
+    position: relative;
+    z-index: 1;
+}
+
+.profile-img:hover {
+    transform: rotateY(12deg) scale(1.045) translateY(-8px) skewY(-2deg);
+    box-shadow: 0 24px 56px rgba(0,0,0,0.28), 0 4px 16px rgba(0,120,255,0.13);
+    z-index: 2;
+}
+
+
+.hero h1 span {
+    color: #0078ff;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #0078ff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Sections */
+.section {
+    padding: 60px 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.resume-container {
+    text-align: center;
+}
+.resume-container .btn {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-size: 1.08rem;
+    font-weight: 500;
+    padding: 12px 32px;
+}
+
+.about-container {
+    perspective: 1000px;
+    padding: 20px;
+}
+
+.about-text {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    font-size: 1.08rem;
+    color: #232323;
+    line-height: 1.85;
+    letter-spacing: 0.01em;
+    margin-top: 18px;
+    transition: transform 0.4s ease;
+}
+
+.about-container:hover .about-text {
+    transform: rotateY(6deg) rotateX(2deg) scale(1.02);
+}
+
+.about-text p {
+    margin-bottom: 18px;
+}
+
+.about-list {
+    margin: 12px 0 0 24px;
+    padding-left: 0;
+    list-style-type: disc;
+}
+
+.about-list li {
+    margin-bottom: 6px;
+    font-size: 1.01rem;
+}
+
+.highlight {
+    color: #0078ff;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    background: linear-gradient(90deg, #e3f0ff 60%, #f5faff 100%);
+    border-radius: 3px;
+    padding: 0 3px;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.bg-light {
+    background: #f5f5f5;
+}
+
+/* Skills */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 25px;
+}
+
+
+.skill-card {
+    background: #fff;
+    padding: 30px 15px 20px 15px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.18), 0 1.5px 4px rgba(0,0,0,0.10);
+    transition: transform 0.25s cubic-bezier(.25,.8,.25,1), box-shadow 0.25s;
+    perspective: 600px;
+    position: relative;
+    cursor: pointer;
+    will-change: transform, box-shadow;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px) scale(1.04) rotateY(6deg);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.22), 0 3px 8px rgba(0,0,0,0.13);
+    z-index: 2;
+}
+
+.skill-icon {
+    font-size: 2.2rem;
+    display: block;
+    margin-bottom: 12px;
+    color: #0078ff;
+    filter: drop-shadow(0 2px 2px rgba(0,120,255,0.12));
+}
+
+.skill-img img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    margin-bottom: 0;
+    filter: drop-shadow(0 2px 2px rgba(0,120,255,0.10));
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    padding: 3px;
+}
+
+.ansys-logo {
+    width: 58px !important;
+    height: 58px !important;
+    padding: 2px !important;
+}
+
+.solidworks-logo {
+    width: 58px !important;
+    height: 58px !important;
+    padding: 2px !important;
+}
+
+.autocad-logo {
+    width: 58px !important;
+    height: 58px !important;
+    padding: 2px !important;
+}
+
+
+.skill-title {
+    font-size: 1.08rem;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Projects */
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    margin-top: 24px;
+    padding: 0 20px;
+    justify-items: center;
+}
+
+.project-container {
+    perspective: 1000px;
+    width: 100%;
+    max-width: 300px;
+}
+
+.project-card {
+    background: transparent;
+    width: 100%;
+    height: 160px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+}
+
+.project-card:hover {
+    transform: rotateY(180deg);
+}
+
+.project-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    background: #fff;
+    text-align: center;
+}
+
+.project-back {
+    transform: rotateY(180deg);
+    background: #f9f9f9;
+    color: #333;
+}
+
+.project-card a {
+    color: #0078ff;
+    text-decoration: none;
+}
+
+.project-card h3 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+}
+
+.project-card p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #111;
+    color: #fff;
+    font-size: 14px;
+}
